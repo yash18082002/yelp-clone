@@ -1,0 +1,37 @@
+.map-container {
+  border-radius: 8px;
+  overflow: hidden;
+  box-shadow: 0 2px 8px rgba(0, 0, 0, 0.1);
+}
+
+.map-popup {
+  min-width: 150px;
+}
+
+.map-popup h4 {
+  font-size: 14px;
+  font-weight: 600;
+  color: #0073bb;
+  margin-bottom: 4px;
+}
+
+.map-popup p {
+  font-size: 12px;
+  color: #666;
+  margin: 0;
+}
+
+.map-popup .popup-rating {
+  margin-top: 4px;
+  font-weight: 500;
+  color: #333;
+}
+
+/* Override Leaflet default styles */
+.leaflet-popup-content-wrapper {
+  border-radius: 8px;
+}
+
+.leaflet-popup-content {
+  margin: 12px;
+}

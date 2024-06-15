@@ -1,0 +1,114 @@
+.restaurant-card {
+  display: flex;
+  background: white;
+  border-radius: 8px;
+  overflow: hidden;
+  box-shadow: 0 1px 3px rgba(0, 0, 0, 0.1);
+  text-decoration: none;
+  color: inherit;
+  transition: box-shadow 0.2s, transform 0.2s;
+}
+
+.restaurant-card:hover {
+  box-shadow: 0 4px 12px rgba(0, 0, 0, 0.15);
+  transform: translateY(-2px);
+  text-decoration: none;
+}
+
+.restaurant-card-image {
+  width: 180px;
+  height: 180px;
+  flex-shrink: 0;
+}
+
+.restaurant-card-image img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+}
+
+.restaurant-card-content {
+  padding: 16px;
+  flex: 1;
+  display: flex;
+  flex-direction: column;
+}
+
+.restaurant-name {
+  font-size: 18px;
+  font-weight: 600;
+  color: #0073bb;
+  margin-bottom: 8px;
+}
+
+.restaurant-card:hover .restaurant-name {
+  color: #d32323;
+}
+
+.restaurant-rating {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  margin-bottom: 8px;
+}
+
+.review-count {
+  font-size: 13px;
+  color: #666;
+}
+
+.restaurant-meta {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  font-size: 13px;
+  color: #666;
+  margin-bottom: 8px;
+}
+
+.separator {
+  color: #ccc;
+}
+
+.cuisine {
+  color: #333;
+}
+
+.price-range .active {
+  color: #41a700;
+}
+
+.price-range .inactive {
+  color: #ccc;
+}
+
+.restaurant-location {
+  font-size: 13px;
+  color: #666;
+  margin-bottom: 12px;
+}
+
+.delivery-methods {
+  display: flex;
+  gap: 8px;
+  margin-top: auto;
+}
+
+.delivery-badge {
+  font-size: 11px;
+  padding: 4px 8px;
+  background-color: #f5f5f5;
+  border-radius: 4px;
+  color: #333;
+}
+
+@media (max-width: 576px) {
+  .restaurant-card {
+    flex-direction: column;
+  }
+
+  .restaurant-card-image {
+    width: 100%;
+    height: 200px;
+  }
+}

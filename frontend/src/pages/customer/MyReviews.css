@@ -1,0 +1,154 @@
+.my-reviews-page {
+  padding: 40px 0;
+  min-height: calc(100vh - 70px);
+  background-color: #f5f5f5;
+}
+
+.page-title {
+  margin-bottom: 32px;
+}
+
+.page-title h1 {
+  font-size: 28px;
+  font-weight: 600;
+  margin-bottom: 4px;
+}
+
+.page-title p {
+  color: #666;
+}
+
+.empty-state {
+  background: white;
+  padding: 64px;
+  border-radius: 8px;
+  text-align: center;
+  box-shadow: 0 1px 3px rgba(0, 0, 0, 0.1);
+}
+
+.empty-icon {
+  font-size: 64px;
+  margin-bottom: 16px;
+}
+
+.empty-state h2 {
+  font-size: 24px;
+  margin-bottom: 8px;
+}
+
+.empty-state p {
+  color: #666;
+  margin-bottom: 24px;
+}
+
+.reviews-list {
+  display: flex;
+  flex-direction: column;
+  gap: 20px;
+}
+
+.review-card {
+  background: white;
+  border-radius: 8px;
+  padding: 24px;
+  box-shadow: 0 1px 3px rgba(0, 0, 0, 0.1);
+}
+
+.review-restaurant {
+  display: flex;
+  align-items: center;
+  gap: 16px;
+  padding-bottom: 16px;
+  border-bottom: 1px solid #e6e6e6;
+  margin-bottom: 16px;
+}
+
+.review-restaurant img {
+  width: 60px;
+  height: 60px;
+  border-radius: 8px;
+  object-fit: cover;
+}
+
+.review-restaurant h3 {
+  font-size: 18px;
+  font-weight: 600;
+  color: #0073bb;
+  margin-bottom: 4px;
+}
+
+.review-restaurant h3:hover {
+  color: #d32323;
+}
+
+.restaurant-location {
+  font-size: 13px;
+  color: #666;
+}
+
+.review-content {
+  margin-bottom: 16px;
+}
+
+.review-header {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  margin-bottom: 12px;
+}
+
+.review-date {
+  font-size: 13px;
+  color: #666;
+}
+
+.review-text {
+  color: #333;
+  line-height: 1.6;
+  margin-bottom: 16px;
+}
+
+.review-images {
+  display: flex;
+  gap: 8px;
+  margin-bottom: 16px;
+  overflow-x: auto;
+}
+
+.review-images img {
+  width: 100px;
+  height: 100px;
+  border-radius: 8px;
+  object-fit: cover;
+  flex-shrink: 0;
+}
+
+.review-reactions {
+  display: flex;
+  gap: 16px;
+  font-size: 13px;
+  color: #666;
+}
+
+.review-actions {
+  display: flex;
+  gap: 12px;
+  padding-top: 16px;
+  border-top: 1px solid #e6e6e6;
+}
+
+@media (max-width: 576px) {
+  .review-restaurant {
+    flex-direction: column;
+    text-align: center;
+  }
+
+  .review-reactions {
+    flex-wrap: wrap;
+    justify-content: center;
+  }
+
+  .review-actions {
+    justify-content: center;
+  }
+}
